@@ -13,7 +13,7 @@ depends: [
   "ppx_jane"
   "ppx_log"
   "fmt"
-  "menhir"
+  "menhir" {>= "20180523"}
   "grace"
   "ppx_quick_test"
   "base_quickcheck"
